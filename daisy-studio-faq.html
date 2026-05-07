@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daisy Studio | Facts & FAQ</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            daisyGold: '#f4b942',
+            daisyDeep: '#030b16',
+            daisyBlue: '#07182b',
+            daisyPanel: '#0d1d32'
+          },
+          boxShadow: {
+            glow: '0 0 40px rgba(244,185,66,0.25)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background:
+        radial-gradient(circle at top left, rgba(244,185,66,0.16), transparent 28%),
+        radial-gradient(circle at top right, rgba(28,85,145,0.18), transparent 30%),
+        linear-gradient(135deg, #020812 0%, #061426 45%, #020812 100%);
+      color: #f8fafc;
+    }
+
+    .glass-panel {
+      background: rgba(9, 22, 39, 0.76);
+      border: 1px solid rgba(244,185,66,0.18);
+      backdrop-filter: blur(16px);
+      box-shadow: 0 20px 70px rgba(0,0,0,0.45);
+    }
+
+    .gold-gradient {
+      background: linear-gradient(90deg, #fff2c2, #f4b942, #b77a19);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .feature-card {
+      background: linear-gradient(180deg, rgba(18,39,66,0.92), rgba(7,18,33,0.95));
+      border: 1px solid rgba(244,185,66,0.16);
+      transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(244,185,66,0.5);
+      box-shadow: 0 0 30px rgba(244,185,66,0.16);
+    }
+  </style>
+</head>
+
+<body class="min-h-screen overflow-x-hidden">
+
+  <!-- Navbar -->
+  <header class="navbar max-w-7xl mx-auto px-4 py-5">
+    <div class="flex-1">
+      <a href="index.html" class="flex items-center gap-3 text-2xl font-bold tracking-wide">
+        <span class="w-10 h-10 rounded-full border border-daisyGold flex items-center justify-center text-daisyGold">
+          <i class="fa-regular fa-sun"></i>
+        </span>
+        Daisy <span class="text-daisyGold">Studio</span>
+      </a>
+    </div>
+
+    <nav class="hidden md:flex gap-8 text-sm uppercase tracking-widest text-slate-300">
+      <a href="index.html" class="hover:text-daisyGold">Home</a>
+      <a href="#why-daisyui" class="hover:text-daisyGold">Why DaisyUI</a>
+      <a href="#faq" class="hover:text-daisyGold">FAQ</a>
+      <a href="index.html#purchase" class="hover:text-daisyGold">Buy</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="max-w-7xl mx-auto px-4 pt-8 pb-16 text-center">
+      <p class="uppercase tracking-[0.35em] text-daisyGold text-sm mb-4">
+        Facts & Frequently Asked Questions
+      </p>
+
+      <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">
+        Before You Buy <span class="gold-gradient">Daisy Studio</span>
+      </h1>
+
+      <p class="max-w-3xl mx-auto mt-6 text-slate-300 text-lg">
+        Learn what Daisy Studio does, why it uses DaisyUI, how it compares to Bootstrap-style builders,
+        and how it can help you build cleaner websites faster.
+      </p>
+    </section>
+
+    <!-- Why DaisyUI -->
+    <section id="why-daisyui" class="max-w-6xl mx-auto px-4 py-10">
+      <div class="glass-panel rounded-3xl p-8 md:p-12">
+        <h2 class="text-3xl md:text-5xl font-bold mb-6">
+          Why Build with DaisyUI Instead of Bootstrap?
+        </h2>
+
+        <p class="text-slate-300 text-lg leading-8 mb-5">
+          Bootstrap is powerful and familiar, but many Bootstrap websites can start to look the same unless
+          they are heavily customized. DaisyUI gives you a modern component system built on top of Tailwind CSS,
+          which means you get beautiful ready-made components while still keeping the freedom to customize your
+          design with utility classes.
+        </p>
+
+        <p class="text-slate-300 text-lg leading-8">
+          Daisy Studio was created to make that workflow easier. Instead of memorizing every class or building
+          each section by hand, you can visually design with DaisyUI components, arrange your layout, preview your
+          work, and export your design for real projects.
+        </p>
+      </div>
+    </section>
+
+    <!-- Facts Cards -->
+    <section class="max-w-7xl mx-auto px-4 py-10">
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <div class="feature-card rounded-2xl p-6">
+          <i class="fa-solid fa-wand-magic-sparkles text-4xl text-daisyGold mb-5"></i>
+          <h3 class="text-xl font-bold mb-3">Modern Design Faster</h3>
+          <p class="text-slate-400">
+            DaisyUI helps you create polished layouts without spending hours styling every button, card, navbar, or form.
+          </p>
+        </div>
+
+        <div class="feature-card rounded-2xl p-6">
+          <i class="fa-solid fa-palette text-4xl text-daisyGold mb-5"></i>
+          <h3 class="text-xl font-bold mb-3">Built-In Themes</h3>
+          <p class="text-slate-400">
+            DaisyUI includes theme support, making it easier to change the feel of your site without rebuilding everything.
+          </p>
+        </div>
+
+        <div class="feature-card rounded-2xl p-6">
+          <i class="fa-solid fa-code text-4xl text-daisyGold mb-5"></i>
+          <h3 class="text-xl font-bold mb-3">Developer Friendly</h3>
+          <p class="text-slate-400">
+            Daisy Studio helps bridge the gap between visual design and usable code for HTML, React, and Vue workflows.
+          </p>
+        </div>
+
+        <div class="feature-card rounded-2xl p-6">
+          <i class="fa-solid fa-layer-group text-4xl text-daisyGold mb-5"></i>
+          <h3 class="text-xl font-bold mb-3">Reusable Components</h3>
+          <p class="text-slate-400">
+            Save time by using reusable sections and components instead of recreating the same layout pieces repeatedly.
+          </p>
+        </div>
+
+        <div class="feature-card rounded-2xl p-6">
+          <i class="fa-solid fa-mobile-screen text-4xl text-daisyGold mb-5"></i>
+          <h3 class="text-xl font-bold mb-3">Responsive Workflow</h3>
+          <p class="text-slate-400">
+            Build pages with modern screen sizes in mind so your designs look good on desktop, tablet, and mobile.
+          </p>
+        </div>
+
+        <div class="feature-card rounded-2xl p-6">
+          <i class="fa-solid fa-bolt text-4xl text-daisyGold mb-5"></i>
+          <h3 class="text-xl font-bold mb-3">Less Repetitive Work</h3>
+          <p class="text-slate-400">
+            Daisy Studio is designed to speed up the boring parts of web design so you can focus on the creative work.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="max-w-5xl mx-auto px-4 py-16">
+      <div class="glass-panel rounded-3xl p-8 md:p-12">
+        <p class="uppercase tracking-[0.3em] text-daisyGold text-sm mb-4">Questions</p>
+        <h2 class="text-3xl md:text-5xl font-bold mb-8">Daisy Studio FAQ</h2>
+
+        <div class="space-y-4">
+
+          <div class="collapse collapse-arrow bg-black/30 border border-daisyGold/20">
+            <input type="checkbox" checked />
+            <div class="collapse-title text-xl font-semibold text-daisyGold">
+              What is Daisy Studio?
+            </div>
+            <div class="collapse-content text-slate-300 leading-7">
+              Daisy Studio is a visual website builder designed around DaisyUI components. It helps users build pages faster with drag-and-drop editing, templates, component sections, previews, and export options.
+            </div>
+          </div>
+
+          <div class="collapse collapse-arrow bg-black/30 border border-daisyGold/20">
+            <input type="checkbox" />
+            <div class="collapse-title text-xl font-semibold text-daisyGold">
+              Do I need to know how to code?
+            </div>
+            <div class="collapse-content text-slate-300 leading-7">
+              You do not need to be an expert coder to use Daisy Studio. The visual builder helps you create layouts faster. However, users who know HTML, Tailwind, React, or Vue can take the exported code even further.
+            </div>
+          </div>
+
+          <div class="collapse collapse-arrow bg-black/30 border border-daisyGold/20">
+            <input type="checkbox" />
+            <div class="collapse-title text-xl font-semibold text-daisyGold">
+              Why not just use Bootstrap?
+            </div>
+            <div class="collapse-content text-slate-300 leading-7">
+              Bootstrap is still useful, but DaisyUI gives you a fresh, modern Tailwind-based workflow. It is easier to create unique designs, switch themes, and customize layouts without fighting against heavy default styling.
+            </div>
+          </div>
+
+          <div class="collapse collapse-arrow bg-black/30 border border-daisyGold/20">
+            <input type="checkbox" />
+            <div class="collapse-title text-xl font-semibold text-daisyGold">
+              Can I export my designs?
+            </div>
+            <div class="collapse-content text-slate-300 leading-7">
+              Yes. Daisy Studio is designed to help you build visually and then export your work for real-world use, including HTML, React, and Vue workflows.
+            </div>
+          </div>
+
+          <div class="collapse collapse-arrow bg-black/30 border border-daisyGold/20">
+            <input type="checkbox" />
+            <div class="collapse-title text-xl font-semibold text-daisyGold">
+              Who is Daisy Studio for?
+            </div>
+            <div class="collapse-content text-slate-300 leading-7">
+              Daisy Studio is useful for web designers, freelancers, students, small businesses, ministries, content creators, and developers who want a faster way to create modern web pages.
+            </div>
+          </div>
+
+          <div class="collapse collapse-arrow bg-black/30 border border-daisyGold/20">
+            <input type="checkbox" />
+            <div class="collapse-title text-xl font-semibold text-daisyGold">
+              Is this a subscription?
+            </div>
+            <div class="collapse-content text-slate-300 leading-7">
+              Daisy Studio is presented as a one-time purchase. After purchase, the buyer receives access to the application download and activation information.
+            </div>
+          </div>
+
+          <div class="collapse collapse-arrow bg-black/30 border border-daisyGold/20">
+            <input type="checkbox" />
+            <div class="collapse-title text-xl font-semibold text-daisyGold">
+              Can I use it for client projects?
+            </div>
+            <div class="collapse-content text-slate-300 leading-7">
+              Yes. Daisy Studio is meant to help speed up real web design work, including client layouts, landing pages, business websites, ministry websites, and personal projects.
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="max-w-5xl mx-auto px-4 py-16 text-center">
+      <div class="glass-panel rounded-3xl p-8 md:p-14">
+        <h2 class="text-4xl md:text-5xl font-extrabold mb-5">
+          Ready to Build Faster?
+        </h2>
+        <p class="text-slate-300 text-lg max-w-2xl mx-auto mb-8">
+          Daisy Studio gives you a faster visual workflow for creating DaisyUI websites without losing the power of modern code.
+        </p>
+
+        <a href="index.html#purchase" class="btn btn-lg border-0 bg-daisyGold hover:bg-yellow-500 text-black font-bold shadow-glow px-10">
+          Buy Daisy Studio
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-daisyGold/20 mt-10">
+    <div class="max-w-7xl mx-auto px-4 py-10 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="text-center md:text-left">
+        <p class="font-bold text-xl">Daisy <span class="text-daisyGold">Studio</span></p>
+        <p class="text-slate-500 text-sm">© 2026 David Rose. All rights reserved.</p>
+      </div>
+
+      <div class="flex gap-4">
+        <a href="#" aria-label="LinkedIn" class="btn btn-circle btn-outline border-daisyGold/40 text-daisyGold hover:bg-daisyGold hover:text-black">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="#" aria-label="Twitter / X" class="btn btn-circle btn-outline border-daisyGold/40 text-daisyGold hover:bg-daisyGold hover:text-black">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
+        <a href="#" aria-label="Pinterest" class="btn btn-circle btn-outline border-daisyGold/40 text-daisyGold hover:bg-daisyGold hover:text-black">
+          <i class="fa-brands fa-pinterest-p"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
